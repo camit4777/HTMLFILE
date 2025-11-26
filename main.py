@@ -1,1 +1,2 @@
-print("Hello, Ajit! Welcome to Python.")
+s = "hello"
+print(s[::-1])
